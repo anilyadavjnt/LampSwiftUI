@@ -31,7 +31,6 @@ LampSwiftUI is a beginner-friendly iOS project created to explore SwiftUI and un
 <img width="400" height="550" alt="Simulator Screenshot - iPhone 14 Pro - 2026-12-10 at 18 55 08" src="https://github.com/user-attachments/assets/07c926a9-73f3-4265-bab5-3ee7e0a8e90e" />
 
 
-
 ## ⚙️ Requirements
 
 - macOS
