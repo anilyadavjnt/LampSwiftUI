@@ -24,11 +24,7 @@ LampSwiftUI is a beginner-friendly iOS project created to explore SwiftUI and un
 
 Add your app screenshots here.
 
-```text
-Screenshots/
-├── LampScreen.png
-└── LampOnScreen.png
-```
+
 
 ## ⚙️ Requirements
 
